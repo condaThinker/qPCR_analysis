@@ -151,7 +151,7 @@ git clone https://github.com/condaThinker/qPCR_analysis.git
 若本工具对你的研究有帮助，欢迎在论文中引用（GitHub 仓库页右上角 "Cite this repository" 可直接生成引用格式）：
 
 ```
-condaThinker. (2026). qPCR 快速分析 (qPCR Quick Analysis) (Version 2.0.0) [Computer software].
+condaThinker. (2026). qPCR 快速分析 (qPCR Quick Analysis) (Version 2.0.1) [Computer software].
 https://github.com/condaThinker/qPCR_analysis
 ```
 

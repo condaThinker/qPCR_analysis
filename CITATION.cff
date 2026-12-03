@@ -7,7 +7,7 @@ authors:
   - alias: condaThinker
 repository-code: "https://github.com/condaThinker/qPCR_analysis"
 url: "https://github.com/condaThinker/qPCR_analysis"
-version: 2.0.0
+version: 2.0.1
 date-released: 2026-12-03
 license: MIT
 keywords:
