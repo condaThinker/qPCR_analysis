@@ -4751,8 +4751,11 @@ if (typeof module !== 'undefined' && module.exports) {
     }
     if (!tpl) return;
 
-    // 1) 若模板包含步骤 4 分组映射且当前数据样本名有重叠，先同步步骤 4 分组映射并重汇总组别
-    if (tpl.statGroupMapText && tpl.statGroupMapText.trim() && els.statGroupMap) {
+    // 1) 仅当当前尚未建立任何分组映射时（未在步骤 2 勾选建组且步骤 4 分组映射为空），才从模板恢复样本映射；
+    //    避免覆盖当前板已配置好的分组（否则同一模板中恰好有同名对照样本 c1~c3 时会把新板的 t1~t3 打散）。
+    var hasCurGroupMap = (state.paramGroupMode === 'builder' && builderState.groups.length > 0) ||
+      !!(els.statGroupMap && els.statGroupMap.value.trim());
+    if (!hasCurGroupMap && tpl.statGroupMapText && tpl.statGroupMapText.trim() && els.statGroupMap) {
       var parsedTplMap = QPCR_STATS.parseMapping(tpl.statGroupMapText);
       var mapKeys = Object.keys(parsedTplMap);
       var shouldApplyMap = false;
