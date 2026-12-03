@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "qPCR 快速分析 (qPCR Quick Analysis)"
+abstract: "单文件离线 qPCR 相对定量分析工具，覆盖原始 Ct 表导入、ΔΔCt 计算与矫正回填、Excel 动态公式导出、One-way ANOVA 统计汇总，以及出版级 GraphPad 风格作图与批量导出。"
+type: software
+authors:
+  - alias: condaThinker
+repository-code: "https://github.com/condaThinker/qPCR_analysis"
+url: "https://github.com/condaThinker/qPCR_analysis"
+version: 2.0.0
+date-released: 2026-12-03
+license: MIT
+keywords:
+  - qPCR
+  - RT-qPCR
+  - delta-delta-Ct
+  - relative quantification
+  - data visualization
+  - GraphPad
